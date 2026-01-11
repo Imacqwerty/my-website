@@ -1,0 +1,189 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caprasimo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Road+Rage&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+
+* {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+
+.header img {
+	max-width: 100%vw;
+	width: 100px;
+	cursor: pointer;
+}
+
+.header {
+	background-color: black;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 30px;
+	margin: 20px;
+	border-radius: 15px;
+	
+}
+
+body {
+	background-image: url(../Mywebpage/bc-img1.png);
+}
+
+li, a {
+	text-decoration: none;
+	list-style-type: none;
+	list-style: none;
+	color: white;
+	font-size: 25px;
+	font-family: Russo One;
+	font-weight: 500;
+	cursor: pointer;
+	transition: all 0.3s ease 0s;
+}
+
+
+.nav_links li {
+	display: inline-block;
+	padding: 0px 30px;
+}
+
+a:hover {
+	color: rgba(248, 108, 108, 0.8);
+	border-radius: 5px;
+	
+}
+
+.welcome {
+	display: flex;
+	justify-content: center;
+	padding: 35px;
+	margin: 0px 80px;
+	
+}
+
+.w1 {
+	font-family: Russo One;
+	font-weight: 500;
+	font-size: 80px;
+}
+
+.para {
+	display: flex;
+	justify-content: center;
+	padding: 0px 200px;
+	padding-bottom: 5px;
+	
+	
+	
+}
+
+.w2 {
+	font-family: Russo One;
+	font-weight: 500;
+	font-size: 20px;
+	padding-bottom: 25px;
+	
+	
+}
+
+.form {
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+	max-width: 350px;
+	gap: 10px;
+	padding: 30px 50px 40px 50px;
+	background-color: #153d37;
+	border-radius: 25px;
+	margin: 20px 50px;
+	font-family: Russo One;
+	font-size: 18px;
+	
+}
+
+.form-div {
+	display: flex;
+	justify-content: center;
+	padding-bottom: 25px;
+	
+}
+
+#label {
+	color: white;
+	
+}
+
+
+#submit {
+	margin-top: 10px;
+	border-radius: 25px;
+	font-family: Russo One;
+	transition: all 0.3s ease 0s;
+	
+}
+
+#submit:hover {
+	background-color: #72e0d0;
+}
+
+.footer {
+	background-color: #2b2e2d;
+	padding: 25px;
+	margin-top: 35px;
+}
+
+.fcontent {
+	display: grid;
+	grid-template-columns: 300px 300px;
+	color: white;
+	font-family: Montserrat;
+	justify-content: space-between;
+	
+
+}
+
+.reserved {
+	display: flex;
+	justify-content: center;
+}
+
+.finalfooter {
+	background-color: #2b2e2d;
+	padding: 50px;
+	display: flex;
+	justify-content: center;
+	color: white;
+}
+
+.sm {
+	font-size: 20px;
+}
+
+.about {
+	font-size: 15px;
+}
+
+#fname, #lname, #mname, #age-in, #date-in {
+	transition: all 0.3s ease 0s;
+}
+
+#fname:hover, #lname:hover, #mname:hover, #age-in:hover, #date-in:hover {
+	background-color: #72e0d0;
+}
+
+#terms-label a{
+	font-size: 13px;
+}
+
+#terms-label {
+	font-size: 13px;
+	color: white;
+}
+
+.about {
+	display: flex;
+	max-width: 33vw;
+}
+
